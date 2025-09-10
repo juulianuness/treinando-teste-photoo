@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body, :root {
+    height: 100vh;
+    width: 100vw;
+    
+   
+
+
+    --primary: #617651;
+    --black: #161616;
+    --line: #A5A1A1;
+    --back: #f0eded;
+}
+
+@media (max-width: 1000px) {
+    html, body, :root {
+        font-size: 62.5%;
+    }
+    
+    .navbar img {
+        
+        height: 3rem;
+        
+    } 
+    .banner img {
+    height: 10rem;
+}   
+}
